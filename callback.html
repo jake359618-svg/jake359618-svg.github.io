@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anmeldung – Afkaley Clipwerk</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}a{color:#e5004f}nav a{margin-right:16px}h1{margin-bottom:4px}footer{margin-top:48px;font-size:14px;color:#666}code{background:#f3f3f3;padding:2px 6px;border-radius:4px;word-break:break-all}button{padding:10px 16px;font-size:16px;cursor:pointer}</style></head><body><nav><a href="/">Start</a><a href="/datenschutz.html">Datenschutz</a><a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a></nav><h1>Anmeldung bei TikTok</h1>
+<div id="ok" hidden><p>✅ Die Freigabe hat geklappt. Kopiere jetzt die komplette Adresse dieser Seite und füge sie im Einrichtungsprogramm ein:</p>
+<p><code id="url"></code></p><p><button id="copy">Adresse kopieren</button> <span id="done" hidden>Kopiert!</span></p></div>
+<div id="err" hidden><p>❌ Die Anmeldung wurde abgebrochen oder ist fehlgeschlagen: <code id="msg"></code></p></div>
+<script>
+var p=new URLSearchParams(location.search);
+if(p.get('code')){document.getElementById('ok').hidden=false;document.getElementById('url').textContent=location.href;
+document.getElementById('copy').onclick=function(){navigator.clipboard.writeText(location.href).then(function(){document.getElementById('done').hidden=false;});};}
+else{document.getElementById('err').hidden=false;document.getElementById('msg').textContent=(p.get('error')||'kein Code')+' '+(p.get('error_description')||'');}
+</script><footer>Afkaley Clipwerk · Kontakt: <a href="mailto:jake359618@gmail.com">jake359618@gmail.com</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer></body></html>
